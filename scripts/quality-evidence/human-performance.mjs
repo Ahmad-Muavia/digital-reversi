@@ -31,4 +31,5 @@ const report = {
   passed: times.length === 100 && within >= 95
 }
 
-console.log(JSON.stringify(report, null, 2))
+console.log(JSON.stringify(report, null, 2))`r`nprocess.exitCode = report.passed ? 0 : 1
+
