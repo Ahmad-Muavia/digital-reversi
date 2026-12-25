@@ -416,7 +416,7 @@ together; regression suite green.
   Edge; screenshots of every screen at desktop and phone widths reviewed.
 
 **Sprint 4 / release checklist:** #11–#19 merged in order; CI green on `main`;
-deploy workflow succeeded; real-browser check passes 28/28 against the live
+game published to Vercel from `main`; real-browser check passes 28/28 against the live
 URL; screen-reader check done (see [TESTING.md](TESTING.md#manual-checks)).
 
 ---

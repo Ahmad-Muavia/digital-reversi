@@ -61,12 +61,13 @@ src/
   game/        Pure rules: board, legal moves, captures, turns, matches (no React)
   ai/          Computer player: evaluation, search, Web Worker and client
   hooks/       React state: gameReducer and useMatch
-  components/  Board, GameStatus, SetupScreen, MatchScreen, ResultsPanel, HelpDialog
+  components/  LandingScreen, SetupScreen, MatchScreen, Board, GameStatus, ResultsPanel,
+               HelpDialog, HowToPage, Icon
   test/        Shared test setup
   App.tsx      Application shell
 e2e/           Real-browser check (headless Chrome/Edge)
 docs/          Tech stack, testing report, Jira and sprint plan
-.github/       CI and deployment workflows
+.github/       CI workflow (Vercel deploys from GitHub)
 ```
 
 ## Testing

@@ -8,9 +8,10 @@ evidence. Status values:
 - **Partly evidenced**: implemented, but the exact D3 measurement has not been run yet
 - **Needs people**: can only be verified with real participants
 
-Results below are from actual runs on 11 November 2026 (after the new design,
-#19): `npm test` 254/254, lint clean, build clean, real-browser check 28/28 in
-Chrome 157.0.8103.50 and 28/28 in Edge 157.0.4341.42.
+Results below are from actual runs. After the test-suite review (25 December
+2026): `npm test` 253/253, lint clean, build clean. Real-browser check (11
+November 2026, after the new design, #19): 28/28 in Chrome 157.0.8103.50 and
+28/28 in Edge 157.0.4341.42; it also runs in CI on every push and pull request.
 
 ## Rules (D3 §2.2)
 
